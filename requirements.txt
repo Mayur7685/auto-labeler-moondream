@@ -1,0 +1,5 @@
+# Local VLM Engine dependencies
+moondream>=2.0.0
+pillow>=10.0.0
+torch
+torchvision
